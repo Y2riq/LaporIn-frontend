@@ -1,29 +1,24 @@
-# fe-dummy-ticktrack
+# LaporIn Frontend
 
-This template should help get you started developing with Vue 3 in Vite.
+LaporIn Frontend is a web application built with Vue.js that serves as the user interface for the LaporIn reporting and ticket management system.  
+This application consumes a REST API provided by the LaporIn Laravel backend.
 
-## Recommended IDE Setup
+## Features
+- User authentication (Login & Register)
+- Create and manage reports/tickets
+- View ticket status and details
+- Admin dashboard
+- Responsive layout
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
+## Tech Stack
+- Vue.js
+- Vite
+- Pinia (State Management)
+- Vue Router
+- Axios
 
 ## Project Setup
 
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
+### 1. Clone Repository
+```bash
+git clone https://github.com/Y2riq/LaporIn-frontend.git
